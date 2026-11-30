@@ -1,6 +1,6 @@
 [package]
 name = "mcpg-plugin-backend-grpc"
-version = "0.1.8"
+version = "0.1.9"
 license = "BUSL-1.1"
 edition = "2024"
 description = """
@@ -36,8 +36,8 @@ mcpg-plugin-protocol = { git = "https://github.com/mcpg-dev/mcpg-plugin-protocol
 # cache + DNS-rebinding guard + per-call CEL/cred:// resolution), the
 # exec primitives, and the downstream-error retry shaping.
 mcpg-plugin-backend-net-core = { git = "https://github.com/mcpg-dev/mcpg-plugin-backend-net-core", tag = "v0.1.0-rc.19", version = "=0.1.0-rc.19" }
-mcpg-plugin-sdk      = { git = "https://github.com/mcpg-dev/mcpg-plugin-sdk", tag = "v0.1.0-rc.23", version = "=0.1.0-rc.23", features = ["static-firstparty"] }
-mcpg-plugin-host     = { git = "https://github.com/mcpg-dev/mcpg-plugin-host", tag = "v0.1.0-rc.23", version = "=0.1.0-rc.23" }
+mcpg-plugin-sdk      = { git = "https://github.com/mcpg-dev/mcpg-plugin-sdk", tag = "v0.1.0-rc.25", version = "=0.1.0-rc.25", features = ["static-firstparty"] }
+mcpg-plugin-host     = { git = "https://github.com/mcpg-dev/mcpg-plugin-host", tag = "v0.1.0-rc.25", version = "=0.1.0-rc.25" }
 async-trait    = "0.1"
 futures        = "0.3"
 serde          = { version = "1", features = ["derive"] }
